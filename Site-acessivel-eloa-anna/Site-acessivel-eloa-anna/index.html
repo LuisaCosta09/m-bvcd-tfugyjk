@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Meu Site Acessível</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+    <!-- Menu de controle para navegação e acessibilidade -->
+    <section class="top-control">
+        <div class="nav-shortcuts">
+            <button onclick="goTo('conteudo-principal')" aria-label="Ir para o conteúdo principal">Ir para o conteúdo [1]</button>
+            <button onclick="goTo('menu')" aria-label="Ir para o menu principal">Ir para o menu [2]</button>
+            <button onclick="goTo('search-box')" aria-label="Ir para a busca">Ir para a busca [3]</button>
+            <button onclick="goTo('rodape')" aria-label="Ir para o rodapé">Ir para o rodapé [4]</button>
+        </div>
+        <div class="accessibility-tools">
+            <button onclick="toggleContrast()" aria-label="Ativar/desativar alto contraste">Alto Contraste</button>
+            <button onclick="changeFontSize(1)" aria-label="Aumentar fonte">A+</button>
+            <button onclick="changeFontSize(-1)" aria-label="Diminuir fonte">A-</button>
+            <button onclick="resetFontSize()" aria-label="Redefinir tamanho da fonte">A0</button>
+        </div>
+    </section>
+
+    <!-- Cabeçalho -->
+    <header>
+        <h1>Meu Site Acessível</h1>
+        <!-- Campo de busca -->
+        <form class="search-form" role="search" aria-label="Formulário de busca">
+            <label for="search-box" class="sr-only">Buscar:</label>
+            <input id="search-box" type="text" placeholder="Buscar..." aria-label="Campo de busca">
+            <button type="submit">Buscar</button>
+        </form>
+    </header>
+
+    <!-- Menu de navegação -->
+    <nav id="menu" aria-label="Menu principal">
+        <ul>
+            <li><a href="#">Home</a></li>
+            <li><a href="#">Sobre</a></li>
+            <li><a href="#">Serviços</a></li>
+            <li><a href="#">Contato</a></li>
+        </ul>
+    </nav>
+
+    <!-- Conteúdo principal -->
+     <div class="container">
+    <main id="conteudo-principal">
+        <section class="box">
+            <h2>seção 1</h2>
+            <figure class="fig-flutuante">
+            <img src="img/img elo.jpeg" alt="imagem ilustrativa da seção 1">
+            <figcaption>o pinquim e muito bonito</figcaption>
+            </figure>
+        </section>
+        <section class="box">
+            <h2>seção 2</h2>
+            <figure class="fig-flutuante">
+            <img src="img/img elo.jpeg" alt="imagem ilustrativa da seção 2">
+            <figcaption>o pinquim e muito bonito</figcaption>
+            </figure>
+        </section>
+        <section class="box">
+            <h2>seção 3</h2>
+            <figure class="fig-flutuante">
+            <img src="img/img elo.jpeg" alt="imagem ilustrativa da seção 3">
+            <figcaption>o pinquim e muito bonito</figcaption>
+            </figure>
+        </section>
+        <section class="box">
+            <h2>seção 4</h2>
+            <figure class="fig-flutuante">
+            <img src="img/img elo.jpeg" alt="imagem ilustrativa da seção 4">
+            <figcaption>o pinquim e muito bonito</figcaption>
+            </figure>
+        </section>
+
+        <!-- Barra lateral -->
+        <aside>
+            <h3>Destaques</h3>
+            <ul>
+                <li><a href="#">Notícia 1</a></li>
+                <li><a href="#">Notícia 2</a></li>
+                <li><a href="#">Notícia 3</a></li>
+            </ul>
+        </aside>
+    </main>
+    </div>
+
+    <!-- Rodapé -->
+    <footer id="rodape">
+        <p>&copy; 2025 - Meu Site Acessível. Todos os direitos reservados.</p>
+        <ul class="social-icons">
+  <li><a href="https://facebook.com" target="_blank" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a></li>
+  <li><a href="https://instagram.com" target="_blank" aria-label="Instagram"><i class="fab fa-instagram"></i></a></li>
+  <li><a href="https://twitter.com" target="_blank" aria-label="Twitter"><i class="fab fa-twitter"></i></a></li>
+</ul>
+    </footer>
+    <!-- VLibras - tradução para Libras -->
+<div vw class="enabled">
+  <div vw-access-button class="active"></div>
+  <div vw-plugin-wrapper>
+    <div class="vw-plugin-top-wrapper"></div>
+  </div>
+</div>
+<script src="https://vlibras.gov.br/app/vlibras-plugin.js"></script>
+<script>
+  new window.VLibras.Widget('https://vlibras.gov.br/app');
+</script>
+</body>
+</html>
